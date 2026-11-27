@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Améliorer son style et adopter un ton professionnel</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{min-width:120px}@media(max-width:640px){td:first-child{min-width:0}.carte table{display:block;overflow-x:auto;max-width:100%}}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Écrits professionnels 4 <span>/</span> Module 5</div><h1>Améliorer son style et adopter un ton professionnel</h1><p class="sous">Fiche mémo — Alléger ses phrases, remplacer le négatif, ne jamais mettre le client en faute</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="ecrits_pro_4_M5_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2><span class="num">1 ·</span>Alléger ses phrases</h2>
+<div class="carte">
+<p>Les participes présents, les « si », les « ce qui… c'est » et les cascades de « qui » et de « que » alourdissent la phrase. Presque toujours, une tournure plus directe dit la même chose en moins de mots.</p>
+<table><thead><tr><th>À alléger</th><th>Phrase allégée</th><th>Le procédé</th></tr></thead><tbody><tr><td>Ayant terminé sa formation, la conseillère a rejoint l'équipe.</td><td>Sa formation <b>terminée</b>, la conseillère a rejoint l'équipe.</td><td>Le participe passé seul remplace « ayant + participe ».</td></tr><tr><td>La cliente ayant choisi l'option express, elle sera livrée demain.</td><td>La cliente a choisi l'option express<b> :</b> elle sera livrée demain. · <b>Grâce à</b> l'option express, la cliente sera livrée demain.</td><td>Deux-points, ou un mot de liaison.</td></tr><tr><td>Si nous ne recevons pas votre justificatif, votre dossier sera classé.</td><td><b>Sans justificatif de votre part</b>, nous classerons votre dossier.</td><td>Un complément remplace la proposition en « si ».</td></tr><tr><td>Si vous avez des questions, n'hésitez pas à me contacter.</td><td>Je reste à votre écoute <b>pour toute question</b>.</td><td>La formule positive remplace la condition.</td></tr><tr><td>Ce qui retarde votre livraison, c'est la rupture de stock.</td><td>Votre livraison est retardée <b>par</b> une rupture de stock.</td><td>On commence par le sujet réel.</td></tr><tr><td>Votre commande dépasse 50 €, ce qui fait que la livraison est offerte.</td><td>Votre commande dépasse 50 €<b> :</b> la livraison est offerte.</td><td>Les deux-points remplacent souvent un mot de liaison.</td></tr><tr><td>Restant à votre disposition, nous vous prions d'agréer…</td><td><b>Nous restons</b> à votre disposition et vous prions d'agréer…</td><td>Le verbe conjugué remplace le participe présent.</td></tr></tbody></table>
+<div class="enc ci"><span class="t">LE RÉFLEXE</span>Repérez dans votre brouillon chaque « ayant », chaque « étant », chaque « si » et chaque « ce qui ». Pour chacun, cherchez la tournure plus courte : participe seul, deux-points, complément, verbe conjugué.</div>
+</div>
+<h2><span class="num">2 ·</span>Adopter un ton professionnel</h2>
+<div class="carte">
+<p>Le ton professionnel est courtois, factuel et tourné vers la solution. Il ne met jamais le client en faute, même quand il a tort, et ne laisse pas une difficulté sans issue.</p>
+<table><thead><tr><th>Maladroit</th><th>Professionnel</th><th>Pourquoi</th></tr></thead><tbody><tr><td>Vous n'avez toujours pas payé votre facture.</td><td><b>Sauf erreur de notre part</b>, votre facture est en attente de règlement.</td><td>On constate sans accuser : le client a peut-être payé hier.</td></tr><tr><td>C'est sûrement dû à un oubli.</td><td>à supprimer</td><td>On ne prête pas d'intention au client.</td></tr><tr><td>Si vous ne payez pas sous 48 h, vous aurez une pénalité.</td><td>Nous vous invitons à régler cette somme sous 48 h. <b>À défaut</b>, une pénalité de 8 € s'ajouterait au solde dû.</td><td>La demande d'abord, la conséquence ensuite, au conditionnel.</td></tr><tr><td>Si vous avez des difficultés, vous pouvez appeler le service client.</td><td><b>En cas de difficulté</b>, notre service client se tient à votre disposition au…</td><td>On propose une aide, sans supposer le problème.</td></tr><tr><td>Ce serait intéressant pour vous de payer par prélèvement.</td><td><b>Afin de simplifier</b> vos règlements, nous vous conseillons d'opter pour le prélèvement.</td><td>Le conseil est formulé du point de vue du client.</td></tr><tr><td>Nous nous excusons pour ce retard.</td><td>Nous vous <b>prions de nous excuser</b> pour ce retard. · Nous vous présentons nos excuses.</td><td>Préférez présenter vos excuses : « nous nous excusons » revient à s'excuser soi-même. L'usage varie selon les entreprises.</td></tr></tbody></table>
+<div class="enc al"><span class="t">ADAPTEZ-VOUS À L'ENTREPRISE</span>La manière de présenter des excuses ou de manifester de la compréhension varie d'une entreprise à l'autre. Appliquez les formules de votre service.</div>
+</div>
+<h2><span class="num">3 ·</span>Remplacer le négatif par le positif</h2>
+<div class="carte">
+<p>Un mot négatif reste en mémoire plus longtemps que le reste du message. Dites ce qui est possible, plutôt que ce qui ne l'est pas.</p>
+<table><thead><tr><th>Formulation négative</th><th>Formulation positive</th></tr></thead><tbody><tr><td>Nous ne pouvons pas vous livrer avant lundi.</td><td>Nous pouvons vous livrer <b>dès lundi</b>.</td></tr><tr><td>Votre dossier n'est pas complet.</td><td>Pour finaliser votre dossier, <b>il nous manque</b> votre justificatif de domicile.</td></tr><tr><td>N'oubliez pas de signer le contrat.</td><td><b>Pensez à</b> signer le contrat.</td></tr><tr><td>Nous ne sommes pas joignables le samedi.</td><td>Nous sommes <b>joignables du lundi au vendredi</b>, de 9 h à 18 h.</td></tr><tr><td>Pas de problème pour le report.</td><td><b>Bien entendu</b>, nous reportons votre rendez-vous.</td></tr></tbody></table>
+
+</div>
+<h2><span class="num">4 ·</span>À retenir</h2>
+<div class="carte"><ol class="q"><li>Ayant, étant, si, ce qui… c'est : chacun de ces mots signale une phrase à alléger.</li><li>Les deux-points remplacent souvent un mot de liaison et rendent la phrase plus nette.</li><li>On constate sans accuser (sauf erreur de notre part), on demande avant d'annoncer une conséquence, on propose une solution.</li><li>On dit ce qui est possible plutôt que ce qui ne l'est pas, et l'on présente ses excuses sans s'excuser soi-même.</li></ol></div>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
